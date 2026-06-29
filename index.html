@@ -397,7 +397,7 @@
 
     <div class="avatar" id="avatarBox">
       <input type="file" id="avatarInput" accept="image/*">
-      <img id="avatarImg" alt="avatar" src="avatar.jpg">
+      <img id="avatarImg" alt="avatar" src="801.jpg">
       <div class="placeholder-icon" id="avatarPlaceholder">
         <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#7a93a8" stroke-width="1.5">
           <circle cx="12" cy="8" r="4"/>
@@ -561,7 +561,7 @@
 
   (function loadDefaultBg(){
     const testImg = new Image();
-    testImg.onload = () => setBgImage('bg.jpg'); // มีไฟล์ bg.jpg จริงในโฟลเดอร์
+    testImg.onload = () => setBgImage('799.jpg'); // มีไฟล์ bg.jpg จริงในโฟลเดอร์
     testImg.onerror = () => {
       const saved = localStorage.getItem(LS_BG_KEY);
       if(saved) setBgImage(saved); // ไม่มีไฟล์จริง แต่เคยอัปโหลดไว้
